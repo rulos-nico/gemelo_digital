@@ -1,0 +1,6 @@
+filters:
+  and:
+    - categories.contains("Programing")
+views:
+  - type: table
+    name: View

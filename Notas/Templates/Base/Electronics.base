@@ -1,0 +1,6 @@
+filters:
+  and:
+    - categories.contains("Electronics")
+views:
+  - type: table
+    name: View

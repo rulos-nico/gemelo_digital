@@ -1,0 +1,6 @@
+filters:
+  and:
+    - categories.contains("Mathematics")
+views:
+  - type: table
+    name: View
